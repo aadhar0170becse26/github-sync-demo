@@ -1,1 +1,1 @@
-#Github Synchronization Lab
+#Github Syncrhronization Lab
